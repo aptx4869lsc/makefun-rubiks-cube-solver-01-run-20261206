@@ -7,4 +7,4 @@ for (const id of readdirSync(I).sort()) {
   mkdirSync(join(O, id), { recursive: true });
   writeFileSync(join(O, id, 'solution.txt'), 'U U2 U\' D D2 D\' F F2 F\' B B2 B\' R R2 R\' L L2 L\'\n');
 }
-// rev 3
+// rev 4
